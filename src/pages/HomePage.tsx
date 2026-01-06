@@ -7,7 +7,7 @@ import { ProcessFilters } from '@/components/processes/ProcessFilters';
 import { ProcessStartDialog } from '@/components/processes/ProcessStartDialog';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { Loader2, AlertCircle } from 'lucide-react';
-import { Toaster } from '@/components/ui/sonner';
+import { Toaster } from 'sonner';
 const queryClient = new QueryClient({
   defaultOptions: {
     queries: {
