@@ -2,7 +2,7 @@
 
 A professional enterprise dashboard for viewing and managing UiPath Orchestrator processes with a clean, information-dense table interface. Built with React, TypeScript, and the official UiPath SDK for seamless integration with your UiPath automation environment.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/swati354/uipath-orchestrator-process-manager)
 
 ## Features
 
@@ -155,7 +155,7 @@ function ProcessList() {
 
 ### Cloudflare Pages
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/swati354/uipath-orchestrator-process-manager)
 
 #### Manual Deployment
 
